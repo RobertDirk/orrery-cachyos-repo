@@ -1,0 +1,90 @@
+{
+ "gnome_shell": "51",
+ "extensions": [
+  {
+   "uuid": "dash-to-dock@micxgx.gmail.com",
+   "version": 111,
+   "url": "https://extensions.gnome.org/download-extension/dash-to-dock@micxgx.gmail.com.shell-extension.zip?version_tag=79422",
+   "sha256": "570c4f6ffffee71c13c6f97bc3beddf0f0edc3d0cef01dbc79473ffa3b2c92fb"
+  },
+  {
+   "uuid": "blur-my-shell@aunetx",
+   "version": 78,
+   "url": "https://extensions.gnome.org/download-extension/blur-my-shell@aunetx.shell-extension.zip?version_tag=78246",
+   "sha256": "065d53b27dff3bbdd867deeab0316c030da7702c8c313c2a734d0eb05cf4f4a7"
+  },
+  {
+   "uuid": "user-theme@gnome-shell-extensions.gcampax.github.com",
+   "version": 78,
+   "url": "https://extensions.gnome.org/download-extension/user-theme@gnome-shell-extensions.gcampax.github.com.shell-extension.zip?version_tag=75038",
+   "sha256": "f5e8b7104f2385ac8f7df7fa151ced9d25ed84cfa80ea9dd56329f372001fa07"
+  },
+  {
+   "uuid": "compiz-alike-magic-lamp-effect@hermes83.github.com",
+   "version": 25,
+   "url": "https://extensions.gnome.org/download-extension/compiz-alike-magic-lamp-effect@hermes83.github.com.shell-extension.zip?version_tag=76122",
+   "sha256": "a3a445a0f0329b581fec6edd2c33f143eec9b267cbb9b028bb6d7bff990cc420"
+  },
+  {
+   "uuid": "tilingshell@ferrarodomenico.com",
+   "version": 77,
+   "url": "https://extensions.gnome.org/download-extension/tilingshell@ferrarodomenico.com.shell-extension.zip?version_tag=76684",
+   "sha256": "17ab42f990d9b55f66009f50089ca172c62d206b03d0534ac5d9b63cf44e1cd1"
+  },
+  {
+   "uuid": "appindicatorsupport@rgcjonas.gmail.com",
+   "version": 66,
+   "url": "https://extensions.gnome.org/download-extension/appindicatorsupport@rgcjonas.gmail.com.shell-extension.zip?version_tag=75340",
+   "sha256": "94fe0ef32b84f184fee0ce2bb0edca7020a99e48210c43bbfc0c884a5c4660de"
+  },
+  {
+   "uuid": "clipboard-indicator@tudmotu.com",
+   "version": 74,
+   "url": "https://extensions.gnome.org/download-extension/clipboard-indicator@tudmotu.com.shell-extension.zip?version_tag=78425",
+   "sha256": "3e5af0e8f2a4c8facdf467bee67434eeb5f71be0f6181fc6b73fd14b95d65523"
+  },
+  {
+   "uuid": "caffeine@patapon.info",
+   "version": 61,
+   "url": "https://extensions.gnome.org/download-extension/caffeine@patapon.info.shell-extension.zip?version_tag=76057",
+   "sha256": "3ec59c6d1a62c26ba5c45128b084b62ef4e112fa66008768b5094df940e6a164"
+  },
+  {
+   "uuid": "Vitals@CoreCoding.com",
+   "version": 86,
+   "url": "https://extensions.gnome.org/download-extension/Vitals@CoreCoding.com.shell-extension.zip?version_tag=76696",
+   "sha256": "0c7df95d7ad2ab509d9bd892622e8df501f9f719cc079af28b29c936d1d8b97a"
+  },
+  {
+   "uuid": "drive-menu@gnome-shell-extensions.gcampax.github.com",
+   "version": 81,
+   "url": "https://extensions.gnome.org/download-extension/drive-menu@gnome-shell-extensions.gcampax.github.com.shell-extension.zip?version_tag=75030",
+   "sha256": "0615647b0ea13c73b92555ede40e47d89871f21056faf322ad0ea3d3ab1d013d"
+  },
+  {
+   "uuid": "arcmenu@arcmenu.com",
+   "version": 74,
+   "url": "https://extensions.gnome.org/download-extension/arcmenu@arcmenu.com.shell-extension.zip?version_tag=75483",
+   "sha256": "ef414c90dcb5f2b0c6ccb5f8e59fd9963c584789d3d8d26740ddb731100c4b40"
+  }
+ ],
+ "themes": {
+  "whitesur-gtk": {
+   "commit": "d5782652d412137e26fb8ff55b55a5572e4c6995",
+   "url": "https://codeload.github.com/vinceliuice/WhiteSur-gtk-theme/tar.gz/d5782652d412137e26fb8ff55b55a5572e4c6995",
+   "sha256": "9d8be3dca76f7be36dfb6513aa2c301be1ff265a9c1c4c1006b5ed0f89df29f1"
+  },
+  "mactahoe-icons": {
+   "commit": "839848b9a8a38a92a6936e30c4abe35cc6f2546d",
+   "url": "https://codeload.github.com/vinceliuice/MacTahoe-icon-theme/tar.gz/839848b9a8a38a92a6936e30c4abe35cc6f2546d",
+   "sha256": "00cb36a3883e40687ade9f57a0c1dd3e14fda84b73efc69aa86e2be67f32ab0a"
+  },
+  "whitesur-cursors": {
+   "commit": "e190baf618ed95ee217d2fd45589bd309b37672b",
+   "url": "https://codeload.github.com/vinceliuice/WhiteSur-cursors/tar.gz/e190baf618ed95ee217d2fd45589bd309b37672b",
+   "sha256": "35c817c2c26bc4d2c06801cfe6c924a068ad771d3846c5203b04d1c893dd5664"
+  }
+ },
+ "recipe": "cea815c1725db42f166152df914a221f2e62ed9efbca1816911c35ddebf821d3",
+ "serial": 5
+}
